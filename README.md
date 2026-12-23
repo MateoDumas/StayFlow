@@ -84,7 +84,7 @@ Sigue estos pasos para correr el proyecto localmente:
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone https://github.com/MateoDumas2/StayFlow.git
+    git clone https://github.com/MateoDumas/StayFlow.git
     cd StayFlow
     ```
 
@@ -114,7 +114,7 @@ Sigue estos pasos para correr el proyecto localmente:
 **Mateo Dumas** - Full Stack Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tu-perfil)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MateoDumas2)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MateoDumas)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white)](https://tu-portfolio.com)
 
 ---
