@@ -3,9 +3,6 @@
 > **Viaja en tu propia sintonía.**
 > Una plataforma de reservas moderna que combina búsqueda por voz con IA, pagos sociales y recomendaciones basadas en el "vibe" musical.
 
-![StayFlow Banner](https://via.placeholder.com/1200x400?text=StayFlow+App+Preview)
-*(Nota: Reemplazar con una captura real de la Home)*
-
 ---
 
 ## 🚀 Sobre el Proyecto
@@ -59,16 +56,6 @@ La combinación de **Prisma** con **TypeScript** en el backend y la generación 
 
 ### 3. NestJS (Modularidad)
 El backend está estructurado en módulos (`Listings`, `Auth`, `Reviews`), siguiendo los principios SOLID y permitiendo una fácil escalabilidad y mantenimiento del código.
-
----
-
-## 📸 Capturas de Pantalla
-
-| Búsqueda por Voz | Panel de Anfitrión | Detalle de Propiedad |
-|:---:|:---:|:---:|
-| ![Voice Search](https://via.placeholder.com/300x600?text=Voice+Search) | ![Host Dashboard](https://via.placeholder.com/300x600?text=Host+Dashboard) | ![Listing Detail](https://via.placeholder.com/300x600?text=Listing+Detail) |
-
-*(Nota para reclutadores: El proyecto está en constante evolución. Las capturas pueden variar ligeramente de la versión desplegada).*
 
 ---
 
